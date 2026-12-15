@@ -29,6 +29,6 @@ Open [localhost:5173](http://localhost:5173/). Pull the latest commit after savi
 
 ## Build and deploy
 
-Run `npm run build` and publish the contents of `build/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
+Run `npm run build`, check the result with `npm run preview`, then publish the contents of `build/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[SvelteKit setup guide](https://pagescms.org/docs/integrations/sveltekit/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[SvelteKit setup guide](https://pagescms.org/docs/integrations/sveltekit/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
